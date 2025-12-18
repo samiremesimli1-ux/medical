@@ -1,0 +1,28 @@
+*{
+    box-sizing: border-box;
+}
+header{
+    background: url('first.png') 60% 50%/cover;
+    height: 100vh;
+}
+.bg-mavi{background-color: #6bc2f1;}
+.bg-foot{background-color: #072035;}
+.bg-boz { background-color: #f1f1f1 }
+.col-mavi{color: #6bc2f1;}
+#art1 { background: url('art1.jpg') center/cover }
+#art2 { background: url('art2.jpg') center/cover }
+
+#art1:hover, #art2:hover { opacity: .5; }
+#art1:hover h3, #art2:hover h3 { display: initial!important }
+i{
+    color: #6bc2f1;
+}
+.hun{
+    height: 70px;
+    width: 70px;
+}
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;    /* şəkil kəsilsə də kvadrat qalır */
+}
